@@ -1,0 +1,2 @@
+-- Já aplicado no banco em 07/12/2026: Lotes 01 e 02 importados das planilhas (fechados) e Lote 03 aberto.
+-- Lote 01: Vanuza devolve R$ 218,07 ao Guilherme. Lote 02: Vanuza devolve R$ 6.276,20 ao Guilherme.
